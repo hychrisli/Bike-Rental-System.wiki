@@ -16,3 +16,11 @@ Sample User Message
 }
 
 ```
+Alternatively 
+```json
+{
+    "transaction_id": "UUID",
+    "user_id": "abc",
+    "station_id" : 1,
+}
+```
