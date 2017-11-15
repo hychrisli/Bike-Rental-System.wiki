@@ -8,18 +8,11 @@ Publish
 ```json
 {  
    "transaction_id":"UUID",
-   "user":{  
-      "id":"abc"
-   },
+   "user_id":"abc",
    "is_reserved":"true",
-   "timeout":"",
-   "bike":{  
-      "bike_id":1
-   },
-   "station":{  
-      "station_id":1,
-      "address":"San Jose"
-   }
+   "timeout":"", 
+   "bike_id":1, 
+   "station_id":1,
 }
 ```
 * Message 2
@@ -27,16 +20,11 @@ Publish
 ```json
 {  
    "transaction_id":"UUID",
-   "user":{  
-      "id":"abc"
-   },
+   "user_id":"abc",
    "is_reserved":"false",
-   "bike":{  
-
-   },
-   "station":{  
-
-   }
+   "timeout":"", 
+   "bike_id":0, 
+   "station_id":0,
 }
 
 ```
