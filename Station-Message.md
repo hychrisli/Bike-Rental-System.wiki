@@ -10,7 +10,6 @@ Publish
    "transaction_id":"UUID",
    "user_id":"abc",
    "is_reserved":"true",
-   "timeout":"", 
    "bike_id":1, 
    "station_id":1,
 }
@@ -22,9 +21,16 @@ Publish
    "transaction_id":"UUID",
    "user_id":"abc",
    "is_reserved":"false",
-   "timeout":"", 
    "bike_id":0, 
    "station_id":0,
 }
 
 ```
+
+* Completion Messge
+```json
+{
+   "transaction_id":"UUID",
+   "user_id":"abc",
+   "grand_total": 123,
+}
