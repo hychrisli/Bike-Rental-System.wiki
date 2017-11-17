@@ -16,7 +16,11 @@ Sample User Message
 }
 
 ```
-Alternatively 
+
+* Alternatively
+  * TOPIC_RESERVATION
+  * SUB_RESERVATION
+  * After successful balance check
 ```json
 {
     "transaction_id": "UUID",
