@@ -1,7 +1,7 @@
 Publish
 
-* Topic: TOPIC_CONFIRMATION
-* Subscription: SUB_CONFIRMATION
+* Topic name: TOPIC_CONFIRMATION
+* Subscription name: SUB_CONFIRMATION
 * Recipient: User Service, Aggregator
 * Message 1: 
   * Successful Reservation
@@ -27,6 +27,7 @@ Publish
 
 ```
 
+Completion message is sent after Check-In to User Service
 * Completion Message
   * Topic: TOPIC_COMPLETION
   * Sub: SUB_COMPLETION
