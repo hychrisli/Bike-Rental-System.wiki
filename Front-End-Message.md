@@ -9,7 +9,7 @@ Sample Front-End Message
     },
     "station": {
         "id": "sjsu",
-        "address": "santan clara street",
+        "address": "santa clara street",
         "end_time": 2
     },
     "type": "reservation"
