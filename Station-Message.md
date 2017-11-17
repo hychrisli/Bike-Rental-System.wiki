@@ -1,7 +1,7 @@
 Publish
 
-* Topic: Topic_Reservation
-* Subscription: Sub_Reservation
+* Topic: TOPIC_CONFIRMATION
+* Subscription: SUB_CONFIRMATION
 * Recipient: User Service, Aggregator
 * Message 1: 
   * Successful Reservation
@@ -27,7 +27,9 @@ Publish
 
 ```
 
-* Completion Messge
+* Completion Message
+  * Topic: TOPIC_COMPLETION
+  * Sub: SUB_COMPLETION
 ```json
 {
    "transaction_id":"UUID",
